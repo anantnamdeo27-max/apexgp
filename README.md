@@ -2,6 +2,8 @@
 
 A browser-based 3D Formula 1 racing simulator built with **Three.js**, **TypeScript**, **Vite**, and the **Web Audio API**.
 
+**Play Live:** https://anantnamdeo27-max.github.io/apexgp/
+
 ## Features
 
 - **2026 Formula 1 Spec Cars & Active Aero**
